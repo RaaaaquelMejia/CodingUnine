@@ -1,0 +1,140 @@
+---
+title: "Test_tutorial"
+author: "Raquel Mejia"
+format: html
+editor: visual
+---
+
+# Introduction to Quarto for RStudio
+
+## What is Quarto ?
+
+Quarto is an open-source scientific and technical publishing system. It allows to create dynamic content with R, Python, Julia or Observable. With this tool, we can create dynamic presentations, articles or websites taht combine text, figures and R code.
+
+Quarto enables you to weave together content and executable code into a finished document.
+
+## Major Aims of this tutorial
+
+-   Learn the basics of writing with Quarto
+
+-   Creation of a clean document combining text and R code directly from R Studio
+
+## Get Started
+
+**Step 1**
+
+Install Quarto here : <https://quarto.org/docs/get-started/>
+
+**Step 2**
+
+Be sure to have the latest version of RStudio (Version: 2026.01.1+403).
+
+Install in RStudio the following packages :
+
+```{r}
+#| eval: false
+install.packages("tidyverse")
+install.packages("palmerpinguins")
+install.packages("rmarkdown")
+install.packages("quarto")
+install.packages("tinytex")
+
+library(tidyverse)
+library(palmerpenguins)
+library(rmarkdown)
+library(quarto)
+```
+
+**Step 3**
+
+-   Open a new Quarto document in RStudio : *File \> New File \> Quarter Document*.
+
+-   Enter a Title and your name as Author, and press *Create.*
+
+You have two options for the overview : *Source* and *Visual.* You can select it at the top-left corner.
+
+![Source](Fig3.PNG){width="262"} ![](images/clipboard-3770980631.png){width="264"}
+
+*Source* shows the code version of the document, and *Visual* shows the code translation. For this tutorial, we will focus on the *Visual* overview.
+
+## Editing a document
+
+**Step 1 : Text writing and layout**
+
+The *Visual* overview works like a standard document editor, such as Word. At the top, the menu allows you to select the text style, insert headings, subheadings, bullet points, or images.
+
+![](fig4.PNG)
+
+**Tips** : With the *forward slash* *"/",* a shortcut Menu appears.
+
+**Try to create the following text :**
+
+# Learning to use Quarto
+
+## It is easier that it seems
+
+-   It is
+
+-   Very
+
+-   Intuitive !
+
+**Step 2 : adding a R Code Chunk**
+
+To add a code part in your document, type "/" and select "*R Code Chunk*". You can now write a code that will appear in your final document.
+
+The code could be a Running code. The code and the result will appear on the final document.
+
+```{r}
+hello = 1+1
+hello
+```
+
+You can also just show the displayed, by adding `echo: false`. It disables the printing of code (only output is displayed).
+
+```{r}
+#| echo: false
+hello = 1+1
+hello
+```
+
+You can add a Code that not will be executed, just to show orders, by adding `eval: false` .
+
+```{r}
+#| eval: false
+hello = 1+1
+hello
+ 
+```
+
+You can also add code into your main text by putting your code into single quotation marks.
+
+**Try to put a code in this sentence : "I am learning how to use Quanto, look :** `this is a code line`!
+
+## How to look at the document render
+
+**HTML document**
+
+By default, the file will be in HTML format.
+
+You can use the Render button to render the file and preview the output with a single click.
+
+![](fig5.PNG)
+
+It will open a window presenting the document in an HTML format.
+
+**PDF format**
+
+You can also download the document in PDF, by changing the format at the beginning.
+
+![](fig6.PNG)
+
+![](fig7.PNG)
+
+## There is much more to learn !
+
+This basic tutorial comes to the end, however there are plenty more things to do with Quanto !
+
+In this website [Quarto](https://quarto.org/) you will found more information and resources to explore.
+
+Thank you for your patience and attention.
